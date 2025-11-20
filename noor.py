@@ -38,7 +38,7 @@ except ImportError:
 load_dotenv()
 API_ID = int(os.getenv("API_ID", "20687211"))
 API_HASH = os.getenv("API_HASH", "4523f58b045175baaeaf1ba29733f31c")
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8016048090:AAF-sP_SOBe40WaQMpqJGB_IPVWY_IgdAGA")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8016048090:AAGXIPRmIOTyst6pvNLzFgeH__Ry_GWHoiQ")
 BOT_OWNER_ID = int(os.getenv("BOT_OWNER_ID", "7014665654"))
 
 # 🖇️ Terabox api (UPDATED)
